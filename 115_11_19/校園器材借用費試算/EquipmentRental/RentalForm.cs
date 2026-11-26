@@ -46,5 +46,10 @@ namespace EquipmentRental
         {
 
         }
+
+        private void dailyRateCaptionLabel_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

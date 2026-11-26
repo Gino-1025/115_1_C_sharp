@@ -31,6 +31,7 @@ namespace EquipmentRental
             totalCaptionLabel = new Label();
             totalLabel = new Label();
             button1 = new Button();
+            label1 = new Label();
             resultGroupBox.SuspendLayout();
             SuspendLayout();
             // 
@@ -99,11 +100,12 @@ namespace EquipmentRental
             // 
             // resultGroupBox
             // 
+            resultGroupBox.Controls.Add(label1);
             resultGroupBox.Controls.Add(dailyRateCaptionLabel);
             resultGroupBox.Controls.Add(dailyRateLabel);
             resultGroupBox.Controls.Add(totalCaptionLabel);
             resultGroupBox.Controls.Add(totalLabel);
-            resultGroupBox.Location = new Point(27, 281);
+            resultGroupBox.Location = new Point(20, 281);
             resultGroupBox.Name = "resultGroupBox";
             resultGroupBox.Size = new Size(472, 137);
             resultGroupBox.TabIndex = 4;
@@ -114,11 +116,12 @@ namespace EquipmentRental
             // dailyRateCaptionLabel
             // 
             dailyRateCaptionLabel.AutoSize = true;
-            dailyRateCaptionLabel.Location = new Point(18, 33);
+            dailyRateCaptionLabel.Location = new Point(18, 31);
             dailyRateCaptionLabel.Name = "dailyRateCaptionLabel";
             dailyRateCaptionLabel.Size = new Size(100, 28);
             dailyRateCaptionLabel.TabIndex = 0;
             dailyRateCaptionLabel.Text = "每日費用";
+            dailyRateCaptionLabel.Click += dailyRateCaptionLabel_Click;
             // 
             // dailyRateLabel
             // 
@@ -158,6 +161,15 @@ namespace EquipmentRental
             button1.Text = "清除";
             button1.UseVisualStyleBackColor = true;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(18, 59);
+            label1.Name = "label1";
+            label1.Size = new Size(100, 28);
+            label1.TabIndex = 4;
+            label1.Text = "每日費用";
+            // 
             // RentalForm
             // 
             AcceptButton = calculateButton;
@@ -187,5 +199,6 @@ namespace EquipmentRental
             PerformLayout();
         }
         private Button button1;
+        private Label label1;
     }
 }
